@@ -1,0 +1,11 @@
+# Making coherent qubits from a sparse quantum clock
+
+How many spectral lines must survive for a handful of clocks to make a large coherent register? A fixed number r≥2 of identical randomly thinned phase standards produces any diverging subquadratic batch of coherent qubits with high fidelity precisely above a line-count threshold N^(1/r), with an explicit Poisson crossover.
+
+- For the motivation and principal finding, start at README.md.
+- Use science/result.md for clock conversion and its optimal finite fidelity.
+- Use science/threshold.md for the sparse threshold and the quadratic boundary.
+- Read references/README.md for the boundary with prior work and learning/README.md for the source bridge and dependencies.
+- Reproduce the finite cases with python3 verification/check.py. See verification/README.md for scope.
+
+Copies share a mask. The channel may consume them. Joint squared fidelity is distinguished from individual qubit fidelity, exact heralding and a requirement to return the original clock.
